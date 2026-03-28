@@ -1,18 +1,19 @@
-# story_box
+# like_button_plus
 
-A Flutter package for creating story-style UI (like Instagram / Facebook stories).
+A customizable like button for Flutter with count support, custom builders, and toggle behavior.
 
 ## Features
 
-- Story view
-- Inline story items
-- Custom duration
-- Gesture navigation
+- Custom like button widget
+- Like count support
+- Custom icon builder
+- Custom count builder
+- Tap callback support
 
 ## Getting started
 
-Add this to your pubspec.yaml:
+Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  story_box: ^0.0.1
+  like_button_plus: ^0.0.1

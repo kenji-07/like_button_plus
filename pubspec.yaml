@@ -1,7 +1,7 @@
-name: story_box
-description: Display stories just like Whatsapp & Instagram. Can be used inline/inside ListView or Column just like Google News app. Comes with gestures to pause, forward & go to previous page.
+name: like_button_plus
+description: A customizable like button for Flutter with count support, custom builders, and toggle animation.
 version: 0.0.1
-homepage: https://github.com/kenji-07/story_box
+homepage: https://github.com/kenji-07/like_button_plus
 
 environment:
   sdk: '>=3.4.0 <4.0.0'
@@ -9,7 +9,3 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_cache_manager: ^3.4.1
-  rxdart: ^0.28.0
-  video_player: ^2.10.0
-  collection: ^1.19.1
